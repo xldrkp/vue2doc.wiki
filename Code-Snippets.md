@@ -10,4 +10,4 @@ Durch die im Code vorkommenden Zeichen kann es allerdings leicht passieren, dass
 
 ## Code im Fließtext
 
-Soll `Code` im Fließtext ausgezeichnet werden, sind Backticks zu verwenden (nicht das Auslassungszeichen `'`!). Beispiel:
+Soll `Code` im Fließtext ausgezeichnet werden, sind Backticks \` zu verwenden (nicht das Auslassungszeichen `'`). Beispiel:
