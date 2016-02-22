@@ -10,4 +10,7 @@ Durch die im Code vorkommenden Zeichen kann es allerdings leicht passieren, dass
 
 ## Code im Fließtext
 
-Soll `Code` im Fließtext ausgezeichnet werden, sind Backticks \` zu verwenden (nicht das Auslassungszeichen `'`). Beispiel:
+Soll `Code` im Fließtext ausgezeichnet werden, sind Backticks \` zu verwenden (nicht das Auslassungszeichen `'`). Beispiel, bei dem im Text über ein HTML-Tag gesprochen wird:
+
+[[https://github.com/xldrkp/vue2doc/blob/gh-pages/img/inline-code.png|Inline Code]]
+
