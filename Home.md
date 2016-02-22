@@ -1,2 +1,3 @@
 Es war die Idee eines Studenten aus meiner Lehrveranstaltung, das Skript zum Umwandeln von VUE Maps in PDF und ODT-Dokumente als Online-Tool zur Verfügung zu stellen. Nachdem ich den Versuch, mein Skript unter Windows zum Laufen zu bringen, als unzumutbar für Informatikeinsteiger abgebrochen hatte, schrieb ich also den *VUE Converter* auf Basis von [Flask](http://flask.pocoo.org/) und [Pandoc](http://pandoc.org/), der VUE Maps in PDF, HTML, [Markdown](http://pandoc.org/README.html#pandocs-markdown) und ODT umwandeln kann.
 
+[[https://github.com/xldrkp/vue2doc/blob/master/app/static/img/map.png|alt=Example of a Concept Map]]
