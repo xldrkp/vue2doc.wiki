@@ -3,3 +3,11 @@ VUE Maps sehen gut aus, wenn Knoten auch Bilder enthalten. Um sie für den VUE C
 [[https://github.com/xldrkp/vue2doc/blob/gh-pages/img/vpk-speichern.png|alt=Save map as a VUE package]]
 
 Dieses VPK wird dann hochgeladen.
+
+## Fehlerhafte Dateinamen
+
+Mitunter kommt es zu Komplikationen, wenn Dateinamen Leerzeichen enthalten. Unter Windows wird daraus dann `Mein$20Bild.png`. Im XML steht `Mein%20Bild.png`. Serverseitige Korrekturen führen zu Fehlern, da LaTeX kein `$` im Pfadnamen akzeptiert.
+
+## Platzhalterbild
+
+Für beide möglichen Fälle (Bild fehlt und/oder Dateiname ist problematisch) wird in den Text ein Platzhalterbild eingefügt, dass Hinweise zur Behebung des Problems enthält.
