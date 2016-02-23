@@ -11,3 +11,5 @@ Mitunter kommt es zu Komplikationen, wenn Dateinamen Leerzeichen enthalten. Unte
 ## Platzhalterbild
 
 Für beide möglichen Fälle (Bild fehlt und/oder Dateiname ist problematisch) wird in den Text ein Platzhalterbild eingefügt, dass Hinweise zur Behebung des Problems enthält.
+
+[[https://github.com/xldrkp/vue2doc/blob/master/app/static/img/no-image.png]]
